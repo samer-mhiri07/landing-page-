@@ -1,0 +1,26 @@
+[
+  {
+    "status": "success",
+    "message": "Subscription successful. Check your email to confirm.",
+    "data": {
+      "id": "sub_123abc",
+      "email": "john@example.com",
+      "name": "John Doe"
+    }
+  },
+  {
+    "status": "error",
+    "errors": [
+      { "field": "email", "message": "Invalid email format" },
+      { "field": "name", "message": "Name is required" }
+    ]
+  },
+  {
+    "status": "error",
+    "message": "Email already subscribed"
+  },
+  {
+    "status": "error",
+    "message": "Something went wrong. Please try again later."
+  }
+]

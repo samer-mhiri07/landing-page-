@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="SmartTask – Manage tasks, boost productivity. Trusted by 10,000+ teams. Free trial, no credit card required.">
+  <title>SmartTask | Intelligent Task Management for Teams</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+ <header class="header" id="header">
+  <div class="container header-container">
+    <div class="logo">
+      <img src="photo1.jpg" 
+           alt="SmartTask logo" class="logo-icon">
+      Smart<span>Task</span>
+    </div>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="signin">Sign In</a>
+      <a href="#" class="btn-outline">Start Free Trial</a>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="trust-badge"><i class="fas fa-check-circle"></i> Trusted by 10,000+ teams worldwide</div>
+          <h1>Manage Tasks. <span>Boost Productivity.</span></h1>
+          <p>SmartTask helps teams organize their work, track progress, and collaborate seamlessly. Get more done in less time with intelligent task management.</p>
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-primary">Start Free Trial →</a>
+            <a href="#" class="btn btn-outline"><i class="far fa-play-circle"></i> Watch Demo</a>
+          </div>
+          <div class="trial-note">
+            <span><i class="fas fa-calendar-alt"></i> Free 14-day trial</span>
+            <span><i class="fas fa-credit-card"></i> No credit card required</span>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="photo.jpg" alt="SmartTask dashboard preview" loading="lazy" class="dashboard-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Everything you need to stay productive</h2>
+          <p>Powerful features designed to help your team collaborate better and get more done.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Task Management</h3>
+            <p>Create, assign, and track tasks with ease. Set priorities, deadlines, and dependencies to keep projects on schedule.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <h3>Team Collaboration</h3>
+            <p>Real-time updates, comments, and file sharing. Everyone stays in sync.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Analytics Dashboard</h3>
+            <p>Beautiful, interactive charts to track productivity, progress, and resources.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <h3>Cloud Sync</h3>
+            <p>Access tasks from anywhere. Secure, auto‑synced across all devices.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Enterprise Security</h3>
+            <p>Bank‑grade encryption, SSO, and role‑based permissions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Loved by teams everywhere</h2>
+          <p>See what our customers have to say about their experience with SmartTask.</p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <i class="fas fa-quote-left"></i>
+            <p class="testimonial-text">SmartTask has completely transformed how our team works. We've increased productivity by 40% since switching. The intuitive interface makes project management a breeze.</p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sarah Johnson" loading="lazy">
+              <div>
+                <strong>Sarah Johnson</strong>
+                <span>Product Manager at TechCorp</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <i class="fas fa-quote-left"></i>
+            <p class="testimonial-text">The best collaboration tool we’ve ever used. Analytics dashboard gives us real insights, and support is top‑notch. Highly recommend!</p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen" loading="lazy">
+              <div>
+                <strong>Michael Chen</strong>
+                <span>CTO, InnovateLabs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Simple, transparent pricing</h2>
+          <p>Choose the perfect plan for your team. Always know what you'll pay.</p>
+        </div>
+        <div class="pricing-toggle" id="pricingToggle">
+          <button class="toggle-option active" data-plan="month">Monthly</button>
+          <button class="toggle-option" data-plan="year">Yearly <span class="save-badge">Save 20%</span></button>
+        </div>
+        <div class="pricing-grid" id="pricingGrid">
+          <div class="pricing-card" data-monthly="9" data-yearly="7.20">
+            <h3>Basic</h3>
+            <div class="pricing-sub">Perfect for individuals and small teams</div>
+            <div class="price"><span class="currency">$</span><span class="price-value">9</span><span>/month</span></div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Up to 10 team members</li>
+              <li><i class="fas fa-check"></i> 50 projects</li>
+              <li><i class="fas fa-check"></i> 5GB storage</li>
+              <li><i class="fas fa-check"></i> Basic support</li>
+            </ul>
+            <a href="#" class="btn">Get Started</a>
+          </div>
+          <div class="pricing-card" data-monthly="29" data-yearly="23.20">
+            <h3>Pro</h3>
+            <div class="pricing-sub">Best for growing teams & businesses</div>
+            <div class="price"><span class="currency">$</span><span class="price-value">29</span><span>/month</span></div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Unlimited team members</li>
+              <li><i class="fas fa-check"></i> Unlimited projects</li>
+              <li><i class="fas fa-check"></i> 50GB storage</li>
+              <li><i class="fas fa-check"></i> Priority support</li>
+            </ul>
+            <a href="#" class="btn">Get Started</a>
+          </div>
+          <div class="pricing-card" data-monthly="99" data-yearly="79.20">
+            <h3>Enterprise</h3>
+            <div class="pricing-sub">For large organizations with advanced needs</div>
+            <div class="price"><span class="currency">$</span><span class="price-value">99</span><span>/month</span></div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Unlimited team members</li>
+              <li><i class="fas fa-check"></i> Advanced analytics</li>
+              <li><i class="fas fa-check"></i> 1TB+ storage</li>
+              <li><i class="fas fa-check"></i> Dedicated support + SLA</li>
+            </ul>
+            <a href="#" class="btn">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h2>Stay in the loop</h2>
+            <p>Get product updates, productivity tips, and exclusive offers straight to your inbox.</p>
+            <i class="fas fa-envelope-open-text"></i>
+          </div>
+          <div class="contact-form">
+            <form id="newsletterForm">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Your name" required>
+                <small class="error-message" id="nameError"></small>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" placeholder="Email address" required>
+                <small class="error-message" id="emailError"></small>
+              </div>
+              <button type="submit" class="btn btn-primary">Subscribe →</button>
+              <p class="form-note">No spam, unsubscribe anytime.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">Smart<span>Task</span></div>
+          <p>Boost productivity, one task at a time.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 SmartTask. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
